@@ -1,25 +1,30 @@
-# IKPI Ethics Academy — 100 Soal
+# IKPI Ethics Academy
 
-Website simulasi latihan mengenai prinsip etika dan profesionalisme konsultan pajak.
+Website latihan perpajakan dan profesionalisme.
 
-## Fitur
+## Simulasi Etika Profesi — 100 Soal
+Buka: https://ramindonesia.github.io/ikpi-ethics-academy/
 
-- 100 soal pilihan ganda dengan opsi A–E.
-- Batas waktu 60 detik untuk setiap soal.
-- Pilihan otomatis dikunci saat waktu habis.
-- Jawaban yang benar dan pembahasan ditampilkan setelah setiap soal.
-- Nilai akhir ditampilkan setelah seluruh soal selesai.
-- Jawaban diproses di browser peserta; tidak memerlukan login.
+## Simulasi UKP Tingkat C — 100 Soal Lanjutan
+Buka: https://ramindonesia.github.io/ikpi-ethics-academy/ukp-c/
 
-## Mengaktifkan website publik
+Paket UKP Tingkat C terdiri dari 100 soal orisinal yang dibagi ke dalam delapan modul:
+1. PBB-P5L dan Bea Meterai
+2. KUP, PPSP, dan Pengadilan Pajak
+3. PPh Orang Pribadi dan SPT Tahunan PPh OP
+4. PPh Potong dan Pungut
+5. PPN dan SPT Masa PPN
+6. Kode Etik Profesi Konsultan Pajak
+7. Akuntansi Perpajakan
+8. PPh Badan dan SPT Tahunan PPh Badan
 
-1. Buka tab **Settings** pada repository ini.
-2. Pilih **Pages** pada menu samping.
-3. Pada **Build and deployment**, pilih **Deploy from a branch**.
-4. Pilih branch **main** dan folder **/(root)**, lalu tekan **Save**.
-5. Setelah proses publikasi selesai, website dapat dibuka melalui:
-   https://ramindonesia.github.io/ikpi-ethics-academy/
+Fitur simulasi UKP:
+- 60 detik untuk setiap soal;
+- pilihan terkunci otomatis ketika waktu habis;
+- kunci jawaban dan pembahasan ditampilkan setelah setiap soal;
+- nilai akhir dan tinjauan seluruh pembahasan;
+- validasi otomatis atas 100 soal, keunikan ID, dan duplikasi teks soal.
 
-## Catatan materi
+## Pernyataan
+Soal UKP Tingkat C merupakan materi latihan orisinal. Materi ini bukan naskah ujian resmi, bukan bocoran, dan bukan salinan soal rahasia. Tingkat kompleksitas ditingkatkan melalui studi kasus, penghitungan, pemilihan ketentuan, serta analisis konsekuensi. Soal mengacu pada silabus dan sumber peraturan publik yang ditelusuri pada saat penyusunan; peraturan dapat berubah dan setiap pengguna tetap perlu memeriksa naskah resmi yang berlaku.
 
-Bank soal merupakan materi latihan orisinal mengenai prinsip etika dan profesionalisme. Materi ini **bukan publikasi resmi IKPI**, bukan kutipan pasal, dan belum diverifikasi terhadap naskah resmi Kode Etik serta Standar Profesi IKPI hasil Kongres XII 2024. Untuk pembelajaran berbasis pasal, gunakan naskah resmi yang berlaku sebagai rujukan utama.
