@@ -25,6 +25,13 @@ Fitur simulasi UKP:
 - nilai akhir dan tinjauan seluruh pembahasan;
 - validasi otomatis atas 100 soal, keunikan ID, dan duplikasi teks soal.
 
+## Latihan SMP Kelas VIII — IPS dan Bahasa Indonesia
+Buka: https://ramindonesia.github.io/ikpi-ethics-academy/kelas8/
+
+Paket kelas VIII berisi 80 soal orisinal: 40 IPS dan 40 Bahasa Indonesia, dengan pilihan paket gabungan atau per mata pelajaran, timer 60 detik, kunci jawaban, pembahasan, dan nilai akhir.
+
+Catatan cakupan: topik IPS Bab 1–2 mengikuti daftar materi pada gambar yang diberikan pengguna. Gambar tersebut tidak menampilkan Bab 3–4, sehingga kedua bab itu dilengkapi berdasarkan buku siswa IPS kelas VIII edisi revisi 2024. Bahasa Indonesia Bab 1–4 mengikuti buku edisi revisi kelas VIII.
+
 ## Pernyataan
 Soal UKP Tingkat C merupakan materi latihan orisinal. Materi ini bukan naskah ujian resmi, bukan bocoran, dan bukan salinan soal rahasia. Tingkat kompleksitas ditingkatkan melalui studi kasus, penghitungan, pemilihan ketentuan, serta analisis konsekuensi. Soal mengacu pada silabus dan sumber peraturan publik yang ditelusuri pada saat penyusunan; peraturan dapat berubah dan setiap pengguna tetap perlu memeriksa naskah resmi yang berlaku.
 
