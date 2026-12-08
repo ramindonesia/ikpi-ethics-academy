@@ -1,0 +1,60 @@
+name: Verify and deploy IKPI Ethics Academy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: Validate embedded quiz source
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const crypto = require('node:crypto');
+          const zlib = require('node:zlib');
+          const page = fs.readFileSync('index.html', 'utf8');
+          const match = page.match(/const base64="([A-Za-z0-9+/=]+)";/);
+          if (!match) throw new Error('Embedded quiz payload was not found in index.html');
+          const html = zlib.gunzipSync(Buffer.from(match[1], 'base64')).toString('utf8');
+          const hash = crypto.createHash('sha256').update(html, 'utf8').digest('hex');
+          const expectedHash = 'c70e3fa02fd8c48084c3a01d6b85fa5d4b68f6aed5bc3daf1b5f40e88a3033b0';
+          if (hash !== expectedHash) throw new Error('Source integrity check failed: ' + hash);
+          const start = html.indexOf('const bank = ') + 'const bank = '.length;
+          const end = html.indexOf(';\nlet idx', start);
+          if (start < 'const bank = '.length || end < 0) throw new Error('Question bank declaration was not found');
+          const bank = JSON.parse(html.slice(start, end));
+          if (bank.length !== 100) throw new Error('Expected 100 questions, found ' + bank.length);
+          if (!html.includes('remaining=60') || !html.includes('answer(null,true)')) {
+            throw new Error('60-second timer / auto-lock behavior could not be verified');
+          }
+          console.log('PASS: 100 questions, timer, timeout auto-lock, and SHA-256 integrity verified.');
+          NODE
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
