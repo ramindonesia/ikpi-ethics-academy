@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>UKP Tingkat C — Simulasi 100 Soal</title>
+<style>
+:root{--navy:#102a43;--blue:#1f567c;--teal:#0b776e;--ink:#172b3a;--muted:#617386;--line:#dce5ec;--paper:#f3f6f9;--white:#fff;--good:#146c43;--goodbg:#eaf7ef;--bad:#a12a2a;--badbg:#fff0ef;--gold:#a36b08}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:960px;margin:0 auto;padding:26px 18px 54px}
+header{background:linear-gradient(120deg,#102a43,#174e67);color:#fff;padding:26px 28px;border-radius:18px;box-shadow:0 10px 28px #102a431f}
+.brand{font-size:12px;text-transform:uppercase;letter-spacing:.14em;opacity:.8;font-weight:750}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.13;margin:8px 0}
+header p{max-width:700px;color:#e2eef5;margin:10px 0 0}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{border:1px solid #ffffff47;background:#ffffff15;border-radius:999px;padding:5px 11px;font-size:13px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:18px;box-shadow:0 4px 16px #18334a08}
+h2{margin:0 0 12px;font-size:22px;color:var(--navy)}
+h3{margin:0 0 6px;font-size:17px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.module{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fbfdff}
+.module strong{display:block;color:var(--navy);font-size:14px}
+.module span{font-size:13px;color:var(--muted)}
+.notice{border-left:4px solid var(--gold);background:#fff9eb;padding:12px 14px;border-radius:8px;color:#5b4a28;font-size:13px;margin-top:16px}
+.primary{border:0;border-radius:11px;background:var(--teal);color:#fff;font-weight:750;padding:13px 20px;box-shadow:0 4px 12px #0b776e22}
+.primary:hover{background:#095f59}
+.secondary{border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);font-weight:700;padding:10px 15px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.quizhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.counter{font-weight:800;color:var(--navy)}
+.timer{font-size:21px;font-weight:850;font-variant-numeric:tabular-nums;background:#edf3f7;color:var(--navy);padding:8px 15px;border-radius:12px;min-width:88px;text-align:center}
+.timer.warn{background:#fff2de;color:#925800}
+.timer.danger{background:#fff0ef;color:var(--bad)}
+.track{height:8px;border-radius:20px;background:#e8eef3;overflow:hidden;margin:14px 0 18px}
+.track>div{height:100%;width:0;background:var(--teal);transition:width .25s}
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tag{display:inline-block;border-radius:7px;background:#eaf1f6;color:#29506a;font-weight:750;font-size:12px;padding:5px 8px}
+.question{font-size:19px;font-weight:700;line-height:1.5;white-space:pre-wrap;margin:8px 0 18px}
+.option{width:100%;display:flex;align-items:flex-start;gap:12px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:11px;padding:13px 14px;margin:9px 0;color:var(--ink);transition:border-color .12s,background .12s}
+.option:hover:not(:disabled){border-color:#4e829d;background:#f7fbfd}
+.option:disabled{cursor:default;opacity:1}
+.letter{flex:0 0 27px;height:27px;border-radius:8px;display:grid;place-items:center;background:#edf3f7;color:var(--navy);font-weight:800;font-size:13px}
+.option.correct{border-color:#79b997;background:var(--goodbg)}
+.option.correct .letter{background:#ccebd8;color:var(--good)}
+.option.wrong{border-color:#e49b98;background:var(--badbg)}
+.option.wrong .letter{background:#f7d8d6;color:var(--bad)}
+.feedback{margin-top:18px;border:1px solid var(--line);border-radius:13px;padding:16px;background:#f9fbfc}
+.feedback.good{background:var(--goodbg);border-color:#b9dfc8}
+.feedback.bad{background:var(--badbg);border-color:#f0c2be}
+.feedback h3{margin-bottom:8px}
+.answerline{font-weight:800;margin:6px 0}
+.basis{font-size:13px;color:var(--muted);border-top:1px solid #d9e2e8;margin-top:12px;padding-top:10px}
+#nextBtn{margin-top:15px}
+.results{text-align:center}
+.score{font-size:56px;line-height:1;font-weight:900;color:var(--navy);margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:22px;color:var(--navy)}
+.review{border-top:1px solid var(--line);padding:14px 0;text-align:left}
+.review summary{font-weight:750;cursor:pointer;color:var(--navy)}
+.review p{margin:8px 0}
+.link{color:#155b80;text-decoration:none;font-weight:650}
+.link:hover{text-decoration:underline}
+.error{color:var(--bad);font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 10px}
+@media(max-width:650px){.wrap{padding:14px 11px 36px}header{padding:22px 19px}.panel{padding:18px 15px}.grid{grid-template-columns:1fr}.question{font-size:17px}.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">IKPI Ethics Academy · Paket latihan lanjutan</div>
+  <h1>Simulasi UKP Tingkat C</h1>
+  <p>100 soal pilihan ganda berbasis kasus, perhitungan, interpretasi ketentuan, dan pertimbangan profesional. Disusun mengikuti delapan modul UKP yang dipublikasikan Kemenkeu Learning Center.</p>
+  <div class="pills"><span class="pill">100 soal unik</span><span class="pill">60 detik per soal</span><span class="pill">8 modul</span><span class="pill">Pembahasan langsung</span></div>
+</header>
+
+<section class="panel" id="intro">
+  <h2>Petunjuk simulasi</h2>
+  <p class="muted">Pilih jawaban A–E sebelum waktu habis. Setelah jawaban dipilih, sistem mengunci pilihan dan menampilkan kunci, alasan, serta dasar hukum. Jika 60 detik habis, soal otomatis dikunci dan jawaban benar ditampilkan.</p>
+  <div class="grid" id="moduleList"></div>
+  <div class="notice"><strong>Catatan akademik:</strong> seluruh soal merupakan simulasi orisinal, bukan naskah ujian rahasia, bukan bocoran, dan bukan reproduksi soal resmi yang pernah diujikan. Soal dibuat dengan gaya kasus profesional dan tingkat analisis tinggi berdasarkan silabus serta sumber peraturan publik. Asumsi tarif atau formula yang diperlukan untuk menghitung telah dicantumkan dalam soal. Selalu cocokkan hasil belajar dengan peraturan yang berlaku dan bahan resmi penyelenggara.</div>
+  <div class="actions"><button class="primary" id="startBtn" disabled>Memuat bank soal…</button><span id="loadInfo" class="muted small" aria-live="polite"></span></div>
+  <p id="loadError" class="error" role="alert"></p>
+</section>
+
+<section class="panel" id="quiz" hidden>
+  <div class="quizhead"><div><div class="counter" id="counter">Soal 1 dari 100</div><div class="muted small" id="subcounter">Modul 1 dari 8</div></div><div class="timer" id="timer" aria-live="off">01:00</div></div>
+  <div class="track"><div id="progress"></div></div>
+  <div class="meta"><span class="tag" id="moduleTag">Modul</span><span class="muted small">Pilih satu jawaban terbaik</span></div>
+  <div class="question" id="questionText"></div>
+  <div id="options" aria-label="Pilihan jawaban"></div>
+  <div class="feedback" id="feedback" hidden aria-live="polite">
+    <h3 id="feedbackTitle"></h3>
+    <div class="answerline" id="answerLine"></div>
+    <div id="explanation"></div>
+    <div class="basis"><strong>Dasar hukum / rujukan:</strong> <span id="legalBasis"></span></div>
+  </div>
+  <button class="primary" id="nextBtn" hidden>Soal berikutnya →</button>
+</section>
+
+<section class="panel results" id="results" hidden>
+  <h2>Hasil simulasi UKP Tingkat C</h2>
+  <div class="score" id="scorePct">0%</div>
+  <div class="muted" id="scoreLabel"></div>
+  <div class="stats">
+    <div class="stat"><b id="correctCount">0</b><span class="muted small">Benar</span></div>
+    <div class="stat"><b id="wrongCount">0</b><span class="muted small">Salah</span></div>
+    <div class="stat"><b id="timeoutCount">0</b><span class="muted small">Waktu habis</span></div>
+  </div>
+  <p class="muted">Nilai simulasi dihitung dari jumlah jawaban benar dibagi 100 dan dikali 100. Ini hanya indikator latihan, bukan standar kelulusan resmi.</p>
+  <div class="actions" style="justify-content:center"><button class="primary" id="reviewBtn">Tinjau semua pembahasan</button><button class="secondary" id="retryBtn">Ulangi simulasi</button></div>
+  <div id="reviewList" hidden></div>
+</section>
+
+<section class="panel" id="references">
+  <h2>Rujukan utama</h2>
+  <p class="small muted">Rujukan berikut digunakan untuk menyusun cakupan dan contoh kasus. Dasar hukum spesifik juga ditampilkan pada masing-masing pembahasan.</p>
+  <ul class="small">
+    <li><a class="link" href="https://klc.kemenkeu.go.id/sertifikasi/p/2ac06ab6-71bd-4737-b17e-41fc86d558a4" target="_blank" rel="noopener">Kemenkeu Learning Center — modul Uji Kompetensi Perpajakan</a></li>
+    <li><a class="link" href="https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/faq-pp-nomor-20-tahun-2026-penyesuaian-pengaturan-di-bidang-pajak-penghasilan-20261020" target="_blank" rel="noopener">DJP — FAQ PP Nomor 20 Tahun 2026</a></li>
+    <li><a class="link" href="https://jdih.kemenkeu.go.id/dok/pmk-168-tahun-2023" target="_blank" rel="noopener">JDIH Kemenkeu — PMK 168 Tahun 2023 (PPh 21/26)</a></li>
+    <li><a class="link" href="https://jdih.kemenkeu.go.id/dok/pmk-172-tahun-2023/overview" target="_blank" rel="noopener">JDIH Kemenkeu — PMK 172 Tahun 2023 (Transfer Pricing)</a></li>
+    <li><a class="link" href="https://jdih.kemenkeu.go.id/dok/pmk-131-tahun-2024/summary" target="_blank" rel="noopener">JDIH Kemenkeu — PMK 131 Tahun 2024 (PPN)</a></li>
+    <li><a class="link" href="https://www.pajak.go.id/id/peraturan/a1kAnSZEel" target="_blank" rel="noopener">DJP — Undang-Undang Bea Meterai</a></li>
+    <li><a class="link" href="https://www.jdih.kemenkeu.go.id/dok/186-pmk-03-2019" target="_blank" rel="noopener">JDIH Kemenkeu — PMK 186/PMK.03/2019 (PBB)</a></li>
+    <li><a class="link" href="https://ikpi.or.id/articles/dewan-kehormatan-ikpi-pilar-baru-penegakan-kode-etik-dan-standar-profesi" target="_blank" rel="noopener">IKPI — pembaruan Kode Etik dan Standar Profesi Kongres XII 2024</a></li>
+  </ul>
+</section>
+<footer>Simulasi mandiri untuk pembelajaran. Periksa ketentuan terbaru sebelum menerapkan perlakuan pajak pada transaksi nyata.</footer>
+</div>
+<script>
+const files = [
+  "data/01-pbb-bea-meterai.json",
+  "data/02-kup-ppsp-pp.json",
+  "data/03-pph-orang-pribadi.json",
+  "data/04-pph-potput.json",
+  "data/05-ppn.json",
+  "data/06-kode-etik.json",
+  "data/07-akuntansi-perpajakan.json",
+  "data/08-pph-badan.json"
+];
+const $ = id => document.getElementById(id);
+let questions = [];
+let modules = [];
+let index = 0;
+let seconds = 60;
+let deadline = 0;
+let clock = null;
+let locked = false;
+let correct = 0;
+let wrong = 0;
+let timedOut = 0;
+let answers = [];
+const letters = ["A","B","C","D","E"];
+
+async function loadBank(){
+  try{
+    const loaded = await Promise.all(files.map(async path=>{
+      const response = await fetch(path,{cache:"no-store"});
+      if(!response.ok) throw new Error("Gagal memuat "+path+" (HTTP "+response.status+")");
+      return await response.json();
+    }));
+    modules = loaded;
+    questions = loaded.flatMap(m=>m.questions.map(q=>({...q,moduleName:m.module})));
+    const ids = questions.map(q=>q.id);
+    const normalized = questions.map(q=>q.question.toLowerCase().replace(/\s+/g," ").trim());
+    const uniqueIds = new Set(ids);
+    const uniqueQuestions = new Set(normalized);
+    if(questions.length!==100) throw new Error("Bank harus berisi tepat 100 soal. Ditemukan "+questions.length+".");
+    if(uniqueIds.size!==100) throw new Error("Terdapat ID soal yang berulang.");
+    if(uniqueQuestions.size!==100) throw new Error("Terdapat teks soal yang berulang.");
+    for(const q of questions){
+      if(!Array.isArray(q.options)||q.options.length!==5) throw new Error("Opsi tidak lengkap pada "+q.id);
+      if(!Number.isInteger(q.answer)||q.answer<0||q.answer>4) throw new Error("Kunci jawaban tidak valid pada "+q.id);
+      if(!q.explanation||!q.legalBasis) throw new Error("Pembahasan/dasar hukum kosong pada "+q.id);
+    }
+    $("moduleList").innerHTML = modules.map(m=>'<div class="module"><strong>'+escapeHtml(m.module)+'</strong><span>'+m.questions.length+' soal</span></div>').join("");
+    $("startBtn").disabled=false;
+    $("startBtn").textContent="Mulai simulasi 100 soal";
+    $("loadInfo").textContent="100 soal dan 8 modul berhasil dimuat; tidak ditemukan duplikasi.";
+  }catch(err){
+    $("startBtn").disabled=true;
+    $("startBtn").textContent="Bank soal belum siap";
+    $("loadError").textContent=err.message+" Muat ulang halaman, atau hubungi pengelola website.";
+    $("loadInfo").textContent="";
+  }
+}
+function escapeHtml(value){
+  return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function startQuiz(){
+  index=0;correct=0;wrong=0;timedOut=0;answers=[]; $("intro").hidden=true;$("results").hidden=true;$("quiz").hidden=false;$("reviewList").hidden=true;
+  renderQuestion();
+}
+function renderQuestion(){
+  clearInterval(clock);locked=false;seconds=60;deadline=Date.now()+60000;
+  const q=questions[index];
+  $("counter").textContent="Soal "+(index+1)+" dari "+questions.length;
+  $("subcounter").textContent="Paket latihan lanjutan · ID "+q.id;
+  $("moduleTag").textContent=q.moduleName;
+  $("questionText").textContent=q.question;
+  $("progress").style.width=(index/questions.length*100)+"%";
+  $("feedback").hidden=true;$("nextBtn").hidden=true;
+  $("options").innerHTML="";
+  q.options.forEach((option,i)=>{
+    const btn=document.createElement("button");
+    btn.className="option";
+    btn.type="button";
+    btn.innerHTML='<span class="letter">'+letters[i]+'</span><span>'+escapeHtml(option)+'</span>';
+    btn.addEventListener("click",()=>chooseAnswer(i));
+    $("options").appendChild(btn);
+  });
+  updateTimer();
+  clock=setInterval(updateTimer,200);
+}
+function updateTimer(){
+  if(locked)return;
+  seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+  $("timer").textContent="00:"+String(seconds).padStart(2,"0");
+  $("timer").classList.toggle("warn",seconds<=20&&seconds>10);
+  $("timer").classList.toggle("danger",seconds<=10);
+  if(seconds<=0) lockAnswer(null,true);
+}
+function chooseAnswer(choice){if(locked)return;lockAnswer(choice,false);}
+function lockAnswer(choice,timeout){
+  if(locked)return;locked=true;clearInterval(clock);
+  const q=questions[index];const isCorrect=choice===q.answer;
+  if(timeout)timedOut++;
+  else if(isCorrect)correct++;
+  else wrong++;
+  answers[index]={choice,timeout,correct:isCorrect};
+  [...$("options").children].forEach((btn,i)=>{
+    btn.disabled=true;
+    if(i===q.answer)btn.classList.add("correct");
+    else if(i===choice&&!isCorrect)btn.classList.add("wrong");
+  });
+  $("feedback").hidden=false;
+  $("feedback").className="feedback "+(isCorrect?"good":"bad");
+  $("feedbackTitle").textContent=timeout?"Waktu habis — jawaban dikunci":(isCorrect?"Jawaban benar":"Jawaban belum tepat");
+  $("answerLine").textContent="Kunci: "+letters[q.answer]+". "+q.options[q.answer];
+  $("explanation").textContent=q.explanation;
+  $("legalBasis").textContent=q.legalBasis;
+  $("nextBtn").hidden=false;
+  $("nextBtn").textContent=index===questions.length-1?"Lihat hasil akhir":"Soal berikutnya →";
+  $("progress").style.width=((index+1)/questions.length*100)+"%";
+}
+function nextQuestion(){
+  if(!locked)return;
+  if(index<questions.length-1){index++;renderQuestion();}
+  else showResults();
+}
+function showResults(){
+  clearInterval(clock);$("quiz").hidden=true;$("results").hidden=false;
+  const pct=correct;
+  $("scorePct").textContent=pct+"%";
+  $("scoreLabel").textContent="Anda menjawab benar "+correct+" dari 100 soal.";
+  $("correctCount").textContent=correct;
+  $("wrongCount").textContent=wrong;
+  $("timeoutCount").textContent=timedOut;
+  buildReview();
+}
+function buildReview(){
+  const html=questions.map((q,i)=>{
+    const a=answers[i]||{choice:null,timeout:true,correct:false};
+    const user=a.choice===null?"Tidak menjawab (waktu habis)":letters[a.choice]+". "+q.options[a.choice];
+    return '<details class="review"><summary>Soal '+(i+1)+' · '+escapeHtml(q.moduleName)+' · '+(a.correct?"Benar":(a.timeout?"Waktu habis":"Salah"))+'</summary><p><strong>'+escapeHtml(q.question)+'</strong></p><p>Jawaban Anda: '+escapeHtml(user)+'</p><p><strong>Kunci:</strong> '+letters[q.answer]+'. '+escapeHtml(q.options[q.answer])+'</p><p>'+escapeHtml(q.explanation)+'</p><p class="small muted"><strong>Dasar hukum:</strong> '+escapeHtml(q.legalBasis)+'</p></details>';
+  }).join("");
+  $("reviewList").innerHTML="<h2 style='margin-top:22px'>Pembahasan seluruh soal</h2>"+html;
+}
+$("startBtn").addEventListener("click",startQuiz);
+$("nextBtn").addEventListener("click",nextQuestion);
+$("retryBtn").addEventListener("click",startQuiz);
+$("reviewBtn").addEventListener("click",()=>{
+  $("reviewList").hidden=!$("reviewList").hidden;
+  $("reviewBtn").textContent=$("reviewList").hidden?"Tinjau semua pembahasan":"Tutup pembahasan";
+  if(!$("reviewList").hidden)$("reviewList").scrollIntoView({behavior:"smooth",block:"start"});
+});
+loadBank();
+</script>
+</body>
+</html>
