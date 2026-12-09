@@ -1,0 +1,644 @@
+{
+  "questions": [
+    {
+      "id": "AR01",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Apa arti kata الْمَكْتَبَةُ؟",
+      "options": [
+        "Perpustakaan",
+        "Laboratorium",
+        "Kantin",
+        "Lapangan",
+        "Kelas"
+      ],
+      "answer": 0,
+      "explanation": "الْمَكْتَبَةُ berarti perpustakaan.",
+      "source": "Kosakata: tempat di sekolah"
+    },
+    {
+      "id": "AR02",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti الْمُعَلِّمُ adalah …",
+      "options": [
+        "Murid perempuan",
+        "Guru laki-laki",
+        "Kepala sekolah",
+        "Petugas perpustakaan",
+        "Teman"
+      ],
+      "answer": 1,
+      "explanation": "الْمُعَلِّمُ berarti guru laki-laki. Bentuk perempuan adalah الْمُعَلِّمَةُ.",
+      "source": "Kosakata: profesi di sekolah"
+    },
+    {
+      "id": "AR03",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Kata yang berarti 'buku tulis' ialah …",
+      "options": [
+        "قَلَمٌ",
+        "مِمْحَاةٌ",
+        "دَفْتَرٌ",
+        "مِسْطَرَةٌ",
+        "حَقِيبَةٌ"
+      ],
+      "answer": 2,
+      "explanation": "دَفْتَرٌ berarti buku tulis; قَلَمٌ adalah pena.",
+      "source": "Kosakata: alat sekolah"
+    },
+    {
+      "id": "AR04",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "مَا مَعْنَى السَّاعَةُ؟",
+      "options": [
+        "Hari",
+        "Bulan",
+        "Tahun",
+        "Jam/waktu",
+        "Minggu"
+      ],
+      "answer": 3,
+      "explanation": "السَّاعَةُ berarti jam atau waktu.",
+      "source": "Kosakata: waktu"
+    },
+    {
+      "id": "AR05",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti أَذْهَبُ إِلَى الْمَدْرَسَةِ adalah …",
+      "options": [
+        "Saya pergi ke sekolah",
+        "Saya pulang dari sekolah",
+        "Saya belajar di rumah",
+        "Saya membaca buku",
+        "Saya tidur"
+      ],
+      "answer": 0,
+      "explanation": "أَذْهَبُ = saya pergi; إِلَى الْمَدْرَسَةِ = ke sekolah.",
+      "source": "Fi'il mudhari dan kosakata"
+    },
+    {
+      "id": "AR06",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Apa arti كُرَةُ الْقَدَمِ؟",
+      "options": [
+        "Bola basket",
+        "Bola voli",
+        "Sepak bola",
+        "Bulu tangkis",
+        "Tenis meja"
+      ],
+      "answer": 2,
+      "explanation": "كُرَةُ الْقَدَمِ secara harfiah berarti bola kaki, yaitu sepak bola.",
+      "source": "Kosakata: olahraga"
+    },
+    {
+      "id": "AR07",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Kata الْمِهْنَةُ berarti …",
+      "options": [
+        "Hobi",
+        "Pekerjaan/profesi",
+        "Pelajaran",
+        "Perjalanan",
+        "Keluarga"
+      ],
+      "answer": 1,
+      "explanation": "الْمِهْنَةُ berarti pekerjaan atau profesi.",
+      "source": "Kosakata: profesi"
+    },
+    {
+      "id": "AR08",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti الطَّبِيْبَةُ adalah …",
+      "options": [
+        "Dokter perempuan",
+        "Guru perempuan",
+        "Perawat laki-laki",
+        "Insinyur",
+        "Pedagang"
+      ],
+      "answer": 0,
+      "explanation": "Akhiran ة sering menandai bentuk muannats; الطَّبِيْبَةُ berarti dokter perempuan.",
+      "source": "Kosakata: profesi dan gender"
+    },
+    {
+      "id": "AR09",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟ berarti …",
+      "options": [
+        "Di mana sekolahmu?",
+        "Kapan kamu pergi ke sekolah?",
+        "Siapa gurumu?",
+        "Mengapa kamu belajar?",
+        "Apa nama sekolahmu?"
+      ],
+      "answer": 1,
+      "explanation": "مَتَى adalah kata tanya 'kapan', sedangkan تَذْهَبُ berarti kamu pergi.",
+      "source": "Kata tanya"
+    },
+    {
+      "id": "AR10",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti جَسَدٌ adalah …",
+      "options": [
+        "Pakaian",
+        "Tubuh",
+        "Makanan",
+        "Rumah",
+        "Kendaraan"
+      ],
+      "answer": 1,
+      "explanation": "جَسَدٌ berarti tubuh/badan.",
+      "source": "Kosakata: anggota tubuh"
+    },
+    {
+      "id": "AR11",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Pilih kata Arab untuk 'di atas meja'.",
+      "options": [
+        "تَحْتَ الْمَكْتَبِ",
+        "أَمَامَ الْمَكْتَبِ",
+        "فَوْقَ الْمَكْتَبِ",
+        "خَلْفَ الْمَكْتَبِ",
+        "بَيْنَ الْمَكْتَبَيْنِ"
+      ],
+      "answer": 2,
+      "explanation": "فَوْقَ berarti di atas; الْمَكْتَبِ berarti meja.",
+      "source": "Zharf makan"
+    },
+    {
+      "id": "AR12",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti أُحِبُّ الْقِرَاءَةَ adalah …",
+      "options": [
+        "Saya membenci membaca",
+        "Saya suka membaca",
+        "Saya sedang menulis",
+        "Saya pergi membaca",
+        "Saya membeli buku"
+      ],
+      "answer": 1,
+      "explanation": "أُحِبُّ berarti saya menyukai; الْقِرَاءَةَ berarti kegiatan membaca.",
+      "source": "Kosakata: hobi"
+    },
+    {
+      "id": "AR13",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Apa arti يَوْمُ الْجُمُعَةِ؟",
+      "options": [
+        "Hari Senin",
+        "Hari Rabu",
+        "Hari Jumat",
+        "Hari Sabtu",
+        "Hari Minggu"
+      ],
+      "answer": 2,
+      "explanation": "يَوْمُ الْجُمُعَةِ adalah hari Jumat.",
+      "source": "Kosakata: hari"
+    },
+    {
+      "id": "AR14",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "مَنْ هَذَا؟ digunakan untuk menanyakan …",
+      "options": [
+        "Tempat",
+        "Waktu",
+        "Orang laki-laki/siapa ini",
+        "Jumlah",
+        "Alasan"
+      ],
+      "answer": 2,
+      "explanation": "مَنْ berarti siapa; هَذَا berarti ini (maskulin).",
+      "source": "Kata tanya dan kata tunjuk"
+    },
+    {
+      "id": "AR15",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Arti أُسْرَةٌ adalah …",
+      "options": [
+        "Keluarga",
+        "Sekolah",
+        "Masjid",
+        "Pasar",
+        "Kota"
+      ],
+      "answer": 0,
+      "explanation": "أُسْرَةٌ berarti keluarga.",
+      "source": "Kosakata: keluarga"
+    },
+    {
+      "id": "AR16",
+      "subject": "Bahasa Arab",
+      "chapter": "Mufradat dan ungkapan",
+      "question": "Pada kalimat الْكِتَابُ عَلَى الْمَكْتَبِ, kata عَلَى berarti …",
+      "options": [
+        "Dari",
+        "Ke",
+        "Dengan",
+        "Di atas",
+        "Di bawah"
+      ],
+      "answer": 3,
+      "explanation": "عَلَى adalah huruf jar yang bermakna di atas/pada.",
+      "source": "Harf jar"
+    },
+    {
+      "id": "AR17",
+      "subject": "Bahasa Arab",
+      "chapter": "Harf jar, idhafah, dan zharf makan",
+      "question": "Lengkapi: الْقَلَمُ … الْحَقِيْبَةِ (pena di dalam tas).",
+      "options": [
+        "فِي",
+        "مِنْ",
+        "إِلَى",
+        "عَنْ",
+        "لِـ"
+      ],
+      "answer": 0,
+      "explanation": "فِي berarti di dalam; الْقَلَمُ فِي الْحَقِيْبَةِ = pena di dalam tas.",
+      "source": "Harf jar"
+    },
+    {
+      "id": "AR18",
+      "subject": "Bahasa Arab",
+      "chapter": "Harf jar, idhafah, dan zharf makan",
+      "question": "Kata إِلَى pada أَذْهَبُ إِلَى الْمَسْجِدِ menunjukkan …",
+      "options": [
+        "Asal",
+        "Arah/tujuan",
+        "Kepemilikan",
+        "Perbandingan",
+        "Waktu lampau"
+      ],
+      "answer": 1,
+      "explanation": "إِلَى adalah huruf jar yang menunjukkan arah atau tujuan: ke.",
+      "source": "Harf jar"
+    },
+    {
+      "id": "AR19",
+      "subject": "Bahasa Arab",
+      "chapter": "Harf jar, idhafah, dan zharf makan",
+      "question": "Dalam frasa كِتَابُ الطَّالِبِ, hubungan maknanya adalah …",
+      "options": [
+        "Buku guru",
+        "Buku siswa",
+        "Siswa membaca",
+        "Buku baru",
+        "Dua buku"
+      ],
+      "answer": 1,
+      "explanation": "كِتَابُ الطَّالِبِ adalah susunan idhafah: buku milik siswa/buku siswa.",
+      "source": "Idhafah"
+    },
+    {
+      "id": "AR20",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Kata الْمُدَرِّسَةُ termasuk bentuk …",
+      "options": [
+        "Mudzakkar",
+        "Muannats",
+        "Mutsanna",
+        "Jamak mudzakkar",
+        "Fi'il"
+      ],
+      "answer": 1,
+      "explanation": "الْمُدَرِّسَةُ adalah bentuk feminin (muannats) dari الْمُدَرِّسُ.",
+      "source": "Mudzakkar dan muannats"
+    },
+    {
+      "id": "AR21",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Bentuk mutsanna dari كِتَابٌ adalah …",
+      "options": [
+        "كُتُبٌ",
+        "كَاتِبٌ",
+        "كِتَابَانِ",
+        "مَكْتَبٌ",
+        "كِتَابَةٌ"
+      ],
+      "answer": 2,
+      "explanation": "كِتَابَانِ berarti dua buku, bentuk mutsanna marfu'.",
+      "source": "Mufrad, mutsanna, jamak"
+    },
+    {
+      "id": "AR22",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Bentuk jamak dari طَالِبٌ yang tepat adalah …",
+      "options": [
+        "طَالِبَانِ",
+        "طُلَّابٌ",
+        "طَالِبَةٌ",
+        "مَطْلَبٌ",
+        "طَالِبَتَانِ"
+      ],
+      "answer": 1,
+      "explanation": "طُلَّابٌ merupakan bentuk jamak taksir dari طَالِبٌ.",
+      "source": "Mufrad, mutsanna, jamak"
+    },
+    {
+      "id": "AR23",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Pilih bentuk jamak yang berarti 'guru-guru laki-laki'.",
+      "options": [
+        "مُعَلِّمَاتٌ",
+        "مُعَلِّمَانِ",
+        "مُعَلِّمُونَ",
+        "مُعَلِّمَةٌ",
+        "تَعْلِيْمٌ"
+      ],
+      "answer": 2,
+      "explanation": "مُعَلِّمُونَ adalah jamak mudzakkar salim dari مُعَلِّمٌ.",
+      "source": "Jamak mudzakkar salim"
+    },
+    {
+      "id": "AR24",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Pada kalimat لَيْسَ الْجَوُّ بَارِدًا, maknanya …",
+      "options": [
+        "Cuaca sangat dingin",
+        "Cuaca tidak dingin",
+        "Cuaca sedang hujan",
+        "Cuaca panas sekali",
+        "Cuaca berangin"
+      ],
+      "answer": 1,
+      "explanation": "لَيْسَ digunakan untuk meniadakan keadaan; maknanya cuaca tidak dingin.",
+      "source": "Laisa"
+    },
+    {
+      "id": "AR25",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Kalimat لَيْسَ أَحْمَدُ طَبِيْبًا berarti …",
+      "options": [
+        "Ahmad adalah dokter",
+        "Ahmad bukan dokter",
+        "Ahmad ingin menjadi dokter",
+        "Dokter memanggil Ahmad",
+        "Ahmad pergi ke dokter"
+      ],
+      "answer": 1,
+      "explanation": "لَيْسَ أَحْمَدُ طَبِيْبًا berarti Ahmad bukan seorang dokter.",
+      "source": "Laisa dan jumlah ismiyyah"
+    },
+    {
+      "id": "AR26",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Apa fungsi لَامُ الْمِلْكِيَّةِ pada لِلْمُعَلِّمِ كِتَابٌ؟",
+      "options": [
+        "Menunjukkan waktu",
+        "Menunjukkan kepemilikan/hak",
+        "Menunjukkan tempat",
+        "Menunjukkan larangan",
+        "Menunjukkan pertanyaan"
+      ],
+      "answer": 1,
+      "explanation": "لِـ pada لِلْمُعَلِّمِ menunjukkan kepemilikan atau peruntukan: guru mempunyai/sebuah buku untuk guru.",
+      "source": "Lam li at-tamlik"
+    },
+    {
+      "id": "AR27",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Bilangan ثَلَاثَةٌ berarti …",
+      "options": [
+        "Dua",
+        "Tiga",
+        "Empat",
+        "Lima",
+        "Enam"
+      ],
+      "answer": 1,
+      "explanation": "ثَلَاثَةٌ berarti tiga.",
+      "source": "Bilangan"
+    },
+    {
+      "id": "AR28",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Arti سَاعَةٌ وَاحِدَةٌ adalah …",
+      "options": [
+        "Satu menit",
+        "Satu jam",
+        "Dua jam",
+        "Setengah jam",
+        "Satu hari"
+      ],
+      "answer": 1,
+      "explanation": "سَاعَةٌ وَاحِدَةٌ berarti satu jam.",
+      "source": "Bilangan dan waktu"
+    },
+    {
+      "id": "AR29",
+      "subject": "Bahasa Arab",
+      "chapter": "Tata bahasa dan bilangan",
+      "question": "Pukul 07.00 dalam bahasa Arab yang tepat ialah …",
+      "options": [
+        "السَّاعَةُ السَّابِعَةُ",
+        "السَّاعَةُ الْخَامِسَةُ",
+        "السَّاعَةُ التَّاسِعَةُ",
+        "السَّاعَةُ الثَّانِيَةُ",
+        "السَّاعَةُ الْعَاشِرَةُ"
+      ],
+      "answer": 0,
+      "explanation": "السَّاعَةُ السَّابِعَةُ berarti pukul tujuh.",
+      "source": "As-sa'ah: menyatakan waktu"
+    },
+    {
+      "id": "AR30",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "مَاذَا تَفْعَلُ بَعْدَ الْمَدْرَسَةِ؟ berarti …",
+      "options": [
+        "Siapa gurumu?",
+        "Apa yang kamu lakukan setelah sekolah?",
+        "Kapan sekolah dimulai?",
+        "Di mana rumahmu?",
+        "Berapa umurmu?"
+      ],
+      "answer": 1,
+      "explanation": "مَاذَا تَفْعَلُ berarti apa yang kamu lakukan; بَعْدَ الْمَدْرَسَةِ berarti setelah sekolah.",
+      "source": "Dialog kegiatan harian"
+    },
+    {
+      "id": "AR31",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Bacaan: أَنَا عَلِيٌّ. أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ. مَنْ عَلِيٌّ؟",
+      "options": [
+        "Guru",
+        "Siswa bernama Ali",
+        "Dokter",
+        "Ayah",
+        "Teman Hasan"
+      ],
+      "answer": 1,
+      "explanation": "Teks memperkenalkan penutur: أَنَا عَلِيٌّ (Saya Ali).",
+      "source": "Qira'ah: identitas diri"
+    },
+    {
+      "id": "AR32",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Bacaan: تَقَعُ الْمَكْتَبَةُ أَمَامَ الْفَصْلِ. أين المكتبة؟",
+      "options": [
+        "Di belakang kelas",
+        "Di dalam kelas",
+        "Di depan kelas",
+        "Di samping masjid",
+        "Di bawah kelas"
+      ],
+      "answer": 2,
+      "explanation": "أَمَامَ berarti di depan; teks menyebut perpustakaan berada di depan kelas.",
+      "source": "Qira'ah: tempat dan zharf makan"
+    },
+    {
+      "id": "AR33",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Dialog: سَلْمَى: مَا هِوَايَتُكِ؟ نُور: هِوَايَتِي الرَّسْمُ. Apa hobi Nur?",
+      "options": [
+        "Membaca",
+        "Menggambar",
+        "Berenang",
+        "Memasak",
+        "Bermain bola"
+      ],
+      "answer": 1,
+      "explanation": "الرَّسْمُ berarti menggambar; هِوَايَتِي berarti hobiku.",
+      "source": "Hiwar: hobi"
+    },
+    {
+      "id": "AR34",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Bacaan: أَبِي طَبِيْبٌ وَأُمِّي مُعَلِّمَةٌ. مَا مِهْنَةُ الْأُمِّ؟",
+      "options": [
+        "Dokter",
+        "Pedagang",
+        "Guru",
+        "Perawat",
+        "Petani"
+      ],
+      "answer": 2,
+      "explanation": "مُعَلِّمَةٌ berarti guru perempuan; teks menyebut ibu sebagai guru.",
+      "source": "Qira'ah: profesi"
+    },
+    {
+      "id": "AR35",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Kalimat yang tepat untuk bertanya 'Di mana sekolahmu?' adalah …",
+      "options": [
+        "مَتَى مَدْرَسَتُكَ؟",
+        "أَيْنَ مَدْرَسَتُكَ؟",
+        "مَنْ مَدْرَسَتُكَ؟",
+        "كَمْ مَدْرَسَتُكَ؟",
+        "لِمَاذَا مَدْرَسَتُكَ؟"
+      ],
+      "answer": 1,
+      "explanation": "أَيْنَ berarti di mana; مَدْرَسَتُكَ berarti sekolahmu.",
+      "source": "Kata tanya"
+    },
+    {
+      "id": "AR36",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Ungkapan untuk menjawab شُكْرًا adalah …",
+      "options": [
+        "عَفْوًا",
+        "صَبَاحُ الْخَيْرِ",
+        "إِلَى اللِّقَاءِ",
+        "مَعَ السَّلَامَةِ",
+        "كَيْفَ حَالُكَ؟"
+      ],
+      "answer": 0,
+      "explanation": "عَفْوًا dapat digunakan sebagai jawaban 'sama-sama' atas شُكْرًا.",
+      "source": "Ungkapan sehari-hari"
+    },
+    {
+      "id": "AR37",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Ungkapan salam saat bertemu adalah …",
+      "options": [
+        "مَعَ السَّلَامَةِ",
+        "السَّلَامُ عَلَيْكُمْ",
+        "شُكْرًا جَزِيْلًا",
+        "أَنَا آسِفٌ",
+        "إِلَى اللِّقَاءِ"
+      ],
+      "answer": 1,
+      "explanation": "السَّلَامُ عَلَيْكُمْ adalah salam ketika bertemu.",
+      "source": "Ta'aruf dan salam"
+    },
+    {
+      "id": "AR38",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Pilih kalimat yang berarti 'Saya belajar bahasa Arab setiap hari'.",
+      "options": [
+        "أَنَا أَلْعَبُ كُلَّ يَوْمٍ",
+        "أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ كُلَّ يَوْمٍ",
+        "أَنَا أَنَامُ فِي الْفَصْلِ",
+        "أَنَا أَذْهَبُ إِلَى السُّوْقِ",
+        "أَنَا أَشْرَبُ الْمَاءَ"
+      ],
+      "answer": 1,
+      "explanation": "أَدْرُسُ berarti saya belajar; اللُّغَةَ الْعَرَبِيَّةَ berarti bahasa Arab; كُلَّ يَوْمٍ berarti setiap hari.",
+      "source": "Fi'il mudhari dan kegiatan harian"
+    },
+    {
+      "id": "AR39",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Kata kerja يَكْتُبُ berarti …",
+      "options": [
+        "Dia membaca",
+        "Dia menulis",
+        "Dia duduk",
+        "Dia berdiri",
+        "Dia membuka"
+      ],
+      "answer": 1,
+      "explanation": "يَكْتُبُ adalah fi'il mudhari orang ketiga laki-laki tunggal: dia menulis.",
+      "source": "Fi'il mudhari"
+    },
+    {
+      "id": "AR40",
+      "subject": "Bahasa Arab",
+      "chapter": "Pemahaman teks dan dialog",
+      "question": "Kalimat yang menunjukkan kegiatan lampau 'Ali telah pergi ke masjid' ialah …",
+      "options": [
+        "يَذْهَبُ عَلِيٌّ إِلَى الْمَسْجِدِ",
+        "ذَهَبَ عَلِيٌّ إِلَى الْمَسْجِدِ",
+        "اِذْهَبْ إِلَى الْمَسْجِدِ",
+        "عَلِيٌّ فِي الْمَسْجِدِ",
+        "سَيَذْهَبُ عَلِيٌّ"
+      ],
+      "answer": 1,
+      "explanation": "ذَهَبَ adalah fi'il madhi (lampau), bermakna telah pergi.",
+      "source": "Fi'il madhi dan mudhari"
+    }
+  ]
+}
