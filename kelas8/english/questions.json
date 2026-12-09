@@ -1,0 +1,685 @@
+{
+  "title": "Latihan Bahasa Inggris Kelas VIII SMP",
+  "questions": [
+    {
+      "id": "ENG8-01",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Day at the Museum",
+      "question": "Read the text: “Last Saturday, my class visited the National Museum. We arrived at nine in the morning. A guide showed us ancient tools, traditional clothes, and historical photographs. I enjoyed the visit because I learned how people lived in the past.” Why did the writer enjoy the visit? ",
+      "options": [
+        "The museum was near the school.",
+        "The writer learned about life in the past.",
+        "The class arrived very early.",
+        "The guide gave the class new clothes.",
+        "The writer met an old friend."
+      ],
+      "answer": 1,
+      "explanation": "The text states that the writer enjoyed the visit because it taught them how people lived in the past.",
+      "source": "Recount text: identifying a reason stated in a text."
+    },
+    {
+      "id": "ENG8-02",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Day at the Museum",
+      "question": "Based on the text, what did the guide show the students?",
+      "options": [
+        "Modern computers and robots.",
+        "Paintings made by the students.",
+        "Ancient tools, traditional clothes, and photographs.",
+        "A map of the school.",
+        "Animals from the zoo."
+      ],
+      "answer": 2,
+      "explanation": "The second and third sentences mention ancient tools, traditional clothes, and historical photographs.",
+      "source": "Recount text: finding specific information."
+    },
+    {
+      "id": "ENG8-03",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Day at the Museum",
+      "question": "When did the class visit the museum?",
+      "options": [
+        "Last Friday.",
+        "Last Sunday.",
+        "Last Saturday.",
+        "Yesterday afternoon.",
+        "This morning."
+      ],
+      "answer": 2,
+      "explanation": "The opening sentence says, “Last Saturday, my class visited the National Museum.”",
+      "source": "Recount text: identifying time expressions."
+    },
+    {
+      "id": "ENG8-04",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Helpful Neighbour",
+      "question": "Read: “Mira noticed that Mr. Hasan was carrying two heavy bags. She offered to help him. Mr. Hasan smiled and thanked her. Mira felt happy because a small action could make someone’s day better.” What can we infer about Mira?",
+      "options": [
+        "She dislikes helping older people.",
+        "She is careless with other people.",
+        "She is helpful and considerate.",
+        "She wants to borrow the bags.",
+        "She is afraid of Mr. Hasan."
+      ],
+      "answer": 2,
+      "explanation": "Mira notices someone having difficulty and offers help. This suggests that she is considerate.",
+      "source": "Inference: describing a character from actions."
+    },
+    {
+      "id": "ENG8-05",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Helpful Neighbour",
+      "question": "What does the word “offered” most nearly mean in the text?",
+      "options": [
+        "Refused to do something.",
+        "Volunteered to do something.",
+        "Forgot to do something.",
+        "Was ordered to do something.",
+        "Finished doing something."
+      ],
+      "answer": 1,
+      "explanation": "“Offered to help” means Mira willingly said that she could help.",
+      "source": "Vocabulary in context: meaning of “offered”."
+    },
+    {
+      "id": "ENG8-06",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "The School Garden",
+      "question": "Read: “The school garden looks greener this month. Students water the plants every morning. They also separate dry leaves from plastic waste. As a result, the garden is cleaner and the plants grow well.” What is the main idea?",
+      "options": [
+        "Students are preparing for a competition.",
+        "The garden is improving because students care for it.",
+        "Plastic waste helps plants grow.",
+        "Students water plants only once a month.",
+        "The school will close its garden."
+      ],
+      "answer": 1,
+      "explanation": "The sentences explain students’ care and the positive changes in the garden.",
+      "source": "Reading for gist: identifying the main idea."
+    },
+    {
+      "id": "ENG8-07",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "The School Garden",
+      "question": "The phrase “As a result” shows …",
+      "options": [
+        "a contrast",
+        "a question",
+        "a consequence",
+        "a time sequence",
+        "an example"
+      ],
+      "answer": 2,
+      "explanation": "“As a result” introduces an outcome: the garden becomes cleaner and plants grow well.",
+      "source": "Cohesion: recognizing cause-and-effect connectors."
+    },
+    {
+      "id": "ENG8-08",
+      "subject": "Bahasa Inggris",
+      "chapter": "Reading Comprehension",
+      "topic": "A Weekend Plan",
+      "question": "Read: “Dina is going to visit her grandmother this weekend. She has already bought a train ticket. Her brother will stay at home because he has to finish a science project.” What will Dina do this weekend?",
+      "options": [
+        "Finish her brother’s project.",
+        "Stay at home all weekend.",
+        "Visit her grandmother.",
+        "Buy a science book.",
+        "Cancel her train ticket."
+      ],
+      "answer": 2,
+      "explanation": "The first sentence directly states Dina’s plan to visit her grandmother.",
+      "source": "Reading: identifying a planned activity."
+    },
+    {
+      "id": "ENG8-09",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Choosing the Right Word",
+      "question": "The school library is usually quiet. Students should speak … so they do not disturb others.",
+      "options": [
+        "politely",
+        "loudly",
+        "carelessly",
+        "angrily",
+        "rudely"
+      ],
+      "answer": 0,
+      "explanation": "“Politely” fits the situation: students should speak in a considerate way in a library.",
+      "source": "Vocabulary: choosing an adjective/adverb appropriate to context."
+    },
+    {
+      "id": "ENG8-10",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Environment",
+      "question": "We should bring a reusable bottle to … the amount of plastic waste.",
+      "options": [
+        "increase",
+        "reduce",
+        "collect",
+        "produce",
+        "decorate"
+      ],
+      "answer": 1,
+      "explanation": "A reusable bottle helps reduce single-use plastic waste.",
+      "source": "Vocabulary: environmental action verbs."
+    },
+    {
+      "id": "ENG8-11",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Feelings",
+      "question": "Rani felt … when she had to speak in front of the whole school. Her hands were shaking.",
+      "options": [
+        "confident",
+        "nervous",
+        "proud",
+        "relaxed",
+        "bored"
+      ],
+      "answer": 1,
+      "explanation": "Shaking hands before speaking in public is a clue that Rani feels nervous.",
+      "source": "Vocabulary: interpreting feelings from context."
+    },
+    {
+      "id": "ENG8-12",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Describing Places",
+      "question": "The mountain air is fresh, and the view is … . You can see the valley clearly.",
+      "options": [
+        "crowded",
+        "breathtaking",
+        "dangerous",
+        "ordinary",
+        "noisy"
+      ],
+      "answer": 1,
+      "explanation": "“Breathtaking” describes a view that is extremely beautiful or impressive.",
+      "source": "Descriptive vocabulary: selecting precise adjectives."
+    },
+    {
+      "id": "ENG8-13",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Synonyms",
+      "question": "Which word has the closest meaning to “generous”?",
+      "options": [
+        "Selfish",
+        "Kind-hearted",
+        "Impatient",
+        "Unfriendly",
+        "Careless"
+      ],
+      "answer": 1,
+      "explanation": "A generous person is willing to give or share; “kind-hearted” is the closest option.",
+      "source": "Vocabulary: recognizing synonyms."
+    },
+    {
+      "id": "ENG8-14",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Antonyms",
+      "question": "The opposite of “ancient” is … .",
+      "options": [
+        "old",
+        "historic",
+        "modern",
+        "traditional",
+        "former"
+      ],
+      "answer": 2,
+      "explanation": "“Ancient” means very old; “modern” refers to the present or recent times.",
+      "source": "Vocabulary: recognizing antonyms."
+    },
+    {
+      "id": "ENG8-15",
+      "subject": "Bahasa Inggris",
+      "chapter": "Vocabulary",
+      "topic": "Phrasal Meaning",
+      "question": "If someone says, “Could you look after my little brother?”, the expression “look after” means … .",
+      "options": [
+        "look at",
+        "search for",
+        "take care of",
+        "wait for",
+        "laugh at"
+      ],
+      "answer": 2,
+      "explanation": "“Look after” is a phrasal verb meaning to take care of someone.",
+      "source": "Phrasal verbs: meaning in everyday conversation."
+    },
+    {
+      "id": "ENG8-16",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Simple Past Tense",
+      "question": "Yesterday, we … a documentary about endangered animals.",
+      "options": [
+        "watch",
+        "watches",
+        "watched",
+        "watching",
+        "have watch"
+      ],
+      "answer": 2,
+      "explanation": "“Yesterday” indicates a finished past time, so the simple past form “watched” is needed.",
+      "source": "Simple past tense: regular verbs."
+    },
+    {
+      "id": "ENG8-17",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Simple Past Tense",
+      "question": "My sister … her keys on the bus last night.",
+      "options": [
+        "lose",
+        "loses",
+        "losing",
+        "lost",
+        "has lose"
+      ],
+      "answer": 3,
+      "explanation": "The past form of the irregular verb “lose” is “lost”.",
+      "source": "Simple past tense: irregular verbs."
+    },
+    {
+      "id": "ENG8-18",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Present Continuous",
+      "question": "Look! The children … a traditional dance in the school hall.",
+      "options": [
+        "perform",
+        "performs",
+        "performed",
+        "are performing",
+        "has performed"
+      ],
+      "answer": 3,
+      "explanation": "“Look!” signals an action happening now. The plural subject “children” takes “are performing”.",
+      "source": "Present continuous: actions happening now."
+    },
+    {
+      "id": "ENG8-19",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Present Simple",
+      "question": "My father usually … coffee before going to work.",
+      "options": [
+        "drink",
+        "drinks",
+        "drank",
+        "drinking",
+        "is drink"
+      ],
+      "answer": 1,
+      "explanation": "For a habitual action with a third-person singular subject, add -s: “drinks”.",
+      "source": "Simple present: routines and subject–verb agreement."
+    },
+    {
+      "id": "ENG8-20",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Future Plans",
+      "question": "We … the science exhibition next Monday. We have already registered.",
+      "options": [
+        "visited",
+        "visit yesterday",
+        "are going to visit",
+        "visiting",
+        "has visited"
+      ],
+      "answer": 2,
+      "explanation": "“Next Monday” and the registration indicate a future plan; “are going to visit” is appropriate.",
+      "source": "Future expression: planned activities."
+    },
+    {
+      "id": "ENG8-21",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Comparative Adjectives",
+      "question": "A bicycle is … than a motorcycle, so it is often a better choice for short exercise trips.",
+      "options": [
+        "cheap",
+        "cheapest",
+        "cheaper",
+        "more cheap",
+        "the cheaper"
+      ],
+      "answer": 2,
+      "explanation": "For a short adjective such as “cheap”, the comparative form is “cheaper”.",
+      "source": "Comparative adjectives: comparing two things."
+    },
+    {
+      "id": "ENG8-22",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Superlative Adjectives",
+      "question": "Mount Everest is … mountain above sea level in the world.",
+      "options": [
+        "higher",
+        "the highest",
+        "highest than",
+        "more high",
+        "the most high"
+      ],
+      "answer": 1,
+      "explanation": "A superlative is used to compare one item with the whole group: “the highest”.",
+      "source": "Superlative adjectives: comparing within a group."
+    },
+    {
+      "id": "ENG8-23",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Modal Verbs",
+      "question": "You … wear a helmet when riding a motorcycle. It is important for your safety.",
+      "options": [
+        "might",
+        "must",
+        "would",
+        "could",
+        "may"
+      ],
+      "answer": 1,
+      "explanation": "“Must” expresses a strong obligation, which fits an important safety rule.",
+      "source": "Modal verbs: obligation."
+    },
+    {
+      "id": "ENG8-24",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Modal Verbs",
+      "question": "… I borrow your dictionary for a moment, please?",
+      "options": [
+        "Must",
+        "Should",
+        "May",
+        "Need",
+        "Would to"
+      ],
+      "answer": 2,
+      "explanation": "“May I …?” is a polite way to ask for permission.",
+      "source": "Modal verbs: asking for permission."
+    },
+    {
+      "id": "ENG8-25",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Countable and Uncountable Nouns",
+      "question": "There isn’t … milk left in the refrigerator.",
+      "options": [
+        "many",
+        "a few",
+        "several",
+        "much",
+        "a number of"
+      ],
+      "answer": 3,
+      "explanation": "“Milk” is uncountable, so “much” is used in a negative sentence.",
+      "source": "Quantifiers: much with uncountable nouns."
+    },
+    {
+      "id": "ENG8-26",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Articles",
+      "question": "My mother bought … umbrella because it was raining.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some",
+        "any"
+      ],
+      "answer": 1,
+      "explanation": "“Umbrella” begins with a vowel sound, so the article “an” is correct.",
+      "source": "Articles: a/an based on sound."
+    },
+    {
+      "id": "ENG8-27",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Prepositions",
+      "question": "The English test will begin … 8 a.m. tomorrow.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by",
+        "from"
+      ],
+      "answer": 2,
+      "explanation": "Use “at” for a specific clock time: at 8 a.m.",
+      "source": "Prepositions of time."
+    },
+    {
+      "id": "ENG8-28",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Subject–Verb Agreement",
+      "question": "Neither the teacher nor the students … ready for the outdoor activity because it is raining.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "With “neither … nor”, the verb agrees with the nearer subject. “Students” is plural, so use “are”.",
+      "source": "Subject–verb agreement: neither … nor."
+    },
+    {
+      "id": "ENG8-29",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Pronouns",
+      "question": "Nadia and I finished the poster by … .",
+      "options": [
+        "ourselves",
+        "themselves",
+        "herself",
+        "yourself",
+        "himself"
+      ],
+      "answer": 0,
+      "explanation": "The subject “Nadia and I” is plural and includes the speaker, so the reflexive pronoun is “ourselves”.",
+      "source": "Reflexive pronouns."
+    },
+    {
+      "id": "ENG8-30",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "Conjunctions",
+      "question": "I wanted to play football, … it started to rain heavily.",
+      "options": [
+        "because",
+        "but",
+        "so",
+        "and",
+        "therefore"
+      ],
+      "answer": 1,
+      "explanation": "“But” connects two contrasting ideas: wanting to play and the rain starting.",
+      "source": "Conjunctions: expressing contrast."
+    },
+    {
+      "id": "ENG8-31",
+      "subject": "Bahasa Inggris",
+      "chapter": "Grammar",
+      "topic": "First Conditional",
+      "question": "If you heat ice, it … .",
+      "options": [
+        "melted",
+        "will melted",
+        "melts",
+        "melting",
+        "would melts"
+      ],
+      "answer": 2,
+      "explanation": "This is a general scientific fact, so the zero conditional uses the simple present in both clauses: “If you heat ice, it melts.”",
+      "source": "Conditional sentences: zero conditional for facts."
+    },
+    {
+      "id": "ENG8-32",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Giving Advice",
+      "question": "Your friend says, “I have a headache and I feel tired.” Which response gives suitable advice?",
+      "options": [
+        "You should get some rest.",
+        "You must run faster.",
+        "Why don't you skip breakfast?",
+        "You are always wrong.",
+        "I don't care about that."
+      ],
+      "answer": 0,
+      "explanation": "“You should get some rest” is relevant and polite advice for someone who feels unwell.",
+      "source": "Expressions: giving advice with should."
+    },
+    {
+      "id": "ENG8-33",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Offering Help",
+      "question": "A classmate is carrying many books. What is the most appropriate thing to say?",
+      "options": [
+        "Would you like me to help you?",
+        "You should carry them alone.",
+        "Why are your books so heavy?",
+        "I carried books yesterday.",
+        "Don't bring books tomorrow."
+      ],
+      "answer": 0,
+      "explanation": "The expression politely offers assistance: “Would you like me to help you?”",
+      "source": "Expressions: offering help."
+    },
+    {
+      "id": "ENG8-34",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Asking for Opinion",
+      "question": "Which sentence is used to ask someone’s opinion?",
+      "options": [
+        "I completely agree.",
+        "What do you think about this idea?",
+        "That is a wonderful idea.",
+        "I am sorry to hear that.",
+        "You are welcome."
+      ],
+      "answer": 1,
+      "explanation": "“What do you think about …?” directly asks for another person’s opinion.",
+      "source": "Expressions: asking for opinions."
+    },
+    {
+      "id": "ENG8-35",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Agreeing and Disagreeing",
+      "question": "A: “I think students should read every day.” B: “…” Which response shows polite agreement?",
+      "options": [
+        "I don't think so.",
+        "That is not my problem.",
+        "I agree. Reading can improve our knowledge.",
+        "You are completely mistaken.",
+        "Stop talking about it."
+      ],
+      "answer": 2,
+      "explanation": "The response clearly agrees and gives a supporting reason.",
+      "source": "Expressions: agreeing politely."
+    },
+    {
+      "id": "ENG8-36",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Invitation",
+      "question": "Which response politely accepts an invitation to a birthday party?",
+      "options": [
+        "I'm afraid I can't come.",
+        "Thank you. I'd love to come.",
+        "You should invite someone else.",
+        "I don't know your birthday.",
+        "That party is yesterday."
+      ],
+      "answer": 1,
+      "explanation": "“Thank you. I’d love to come” is a natural and polite acceptance.",
+      "source": "Expressions: accepting an invitation."
+    },
+    {
+      "id": "ENG8-37",
+      "subject": "Bahasa Inggris",
+      "chapter": "Functional Language",
+      "topic": "Asking for Clarification",
+      "question": "You did not hear your teacher’s instruction clearly. What should you say?",
+      "options": [
+        "Could you repeat the instruction, please?",
+        "I heard everything perfectly.",
+        "Please speak to another student.",
+        "I will ignore the instruction.",
+        "You are speaking too much."
+      ],
+      "answer": 0,
+      "explanation": "This is a polite request for the speaker to repeat information.",
+      "source": "Expressions: asking for clarification."
+    },
+    {
+      "id": "ENG8-38",
+      "subject": "Bahasa Inggris",
+      "chapter": "Writing and Text Types",
+      "topic": "Procedure Text",
+      "question": "Which sentence is most suitable for the first step of a procedure about making a cup of tea?",
+      "options": [
+        "Finally, enjoy your tea.",
+        "First, boil some water in a kettle.",
+        "The tea tastes delicious.",
+        "Tea is popular in many countries.",
+        "I drank tea yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Procedure texts usually present steps in sequence. “First” introduces the opening action.",
+      "source": "Procedure text: sequencing instructions."
+    },
+    {
+      "id": "ENG8-39",
+      "subject": "Bahasa Inggris",
+      "chapter": "Writing and Text Types",
+      "topic": "Recount Text",
+      "question": "Which sentence is most likely to appear in the orientation of a recount text?",
+      "options": [
+        "Finally, we returned home happily.",
+        "Last weekend, my family and I went to the beach.",
+        "The beach was cleaner after the activity.",
+        "First, mix the flour and water.",
+        "Please keep the beach clean."
+      ],
+      "answer": 1,
+      "explanation": "The orientation introduces who was involved, when, and where the event happened.",
+      "source": "Recount text: identifying orientation."
+    },
+    {
+      "id": "ENG8-40",
+      "subject": "Bahasa Inggris",
+      "chapter": "Writing and Text Types",
+      "topic": "Descriptive Text",
+      "question": "Which sentence best describes a person’s physical appearance?",
+      "options": [
+        "She always helps her classmates.",
+        "She has shoulder-length wavy hair and bright eyes.",
+        "She visited her aunt last week.",
+        "She will join the competition.",
+        "She studies English every evening."
+      ],
+      "answer": 1,
+      "explanation": "The sentence describes observable physical features, which is typical of descriptive writing.",
+      "source": "Descriptive text: physical description."
+    }
+  ]
+}
